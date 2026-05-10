@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# WhatsApp chat exports (personal data — keep off GitHub)
+data/
+*.txt
+
+# ChromaDB — generated at runtime by ingest.py
+chroma_db/

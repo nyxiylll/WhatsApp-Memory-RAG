@@ -1,0 +1,19 @@
+[project]
+name = "whatsapp-memory-rag"
+version = "0.1.0"
+description = "Ask questions about your WhatsApp chats using local Ollama — a beginner GenAI project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.3.0",
+    "langchain-text-splitters>=1.1.0",
+    "langchain-classic>=1.0.4",
+    "langchain-ollama>=1.1.0",
+    "langchain-chroma>=1.1.0",
+    "chromadb>=1.5.9",
+    "unstructured>=0.15.0",
+    "streamlit>=1.57.0",
+    "python-dotenv>=1.2.2",
+]
